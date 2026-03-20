@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mortgage Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" >
+
+</head>
+<body>
+  <form action="aria lablledby">
+   <div class="container">
+     <div class="form-heading"> 
+        <h1>Mortgage Calculator</h1>
+        <button type="button" class="button-clear" aria-label="clear all form inputs">Clear All</button>
+     </div>
+
+        <div class="input-container">
+        <label for="mortage amount">Mortage Amount</label>
+        <div class="input-symbol" >
+          <div class="pound-symbol">
+            <span class="pound-symbol"><i class="fa-solid fa-dollar-sign"></i>
+            </span>
+          </div>
+        </div>
+        <input class="mortage-amount" id="mortgage-amount" name="principal" type="number" inputmode="decimal"/>
+        <div class="sr-only"></div>
+      </div>
+
+      <div class="mortage term">
+        <label for="rate">Mortage Term</label>
+        <div class="input-with-symbols">
+        <input id="rate" name="rate" type="number"/>
+        <span class="term-symbol">
+          years
+        </span>
+      </div>
+      </div>
+
+      <div class="field3">
+       <div><label for="years">Interest Rate</label>
+        <div><input id="years" name="years" type="number"/>
+        <span class="rate-smybol">%</span>
+      </div></div>
+      </div>
+      <div class="radio-container"></div>
+      <div class="radio-option">
+        <input type="radio" name="repayment" value="repayment">
+        <label for="repayment">Repayment</label>
+      </div>
+      <div class="radio-option">
+        <input type="radio" name="interest-only" value="interest-only">
+        <label for="repayment">interest Only</label>
+      </div></div>
+    </div class="primary">
+       <button type="submit" class="primary"> <i class="fa-solid fa-calculator"></i>Calculate Repayment</button>
+    </div>
+  </form>
+
+<form></form>
+    <div class="result">
+      <h1 class="heading"> Your result</h1> 
+    <p>Your result are shown below based on the information you provided. To adjust the results, edit the form and click "calculate repayment" again  </p>
+    <div class="amount"> 
+      <p> Your monthly repayment</p>
+      <h1 class="money"><i class="fa-solid fa-euro-sign"></i> 1,797.74</h1>
+    </div>
+    </div>
+  </form>
+  </main>
+</body>
+</html>
