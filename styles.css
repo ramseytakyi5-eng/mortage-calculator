@@ -70,6 +70,7 @@ h1 {
   color: var(--state-500);
   font-weight: 400;
   cursor: pointer;
+  
 }
 .button:hover{
   color: var(--state-700);
@@ -252,7 +253,7 @@ i{
 }
 .primary{
   background-color: yellow;
-}*/
+}
 :root {
   --bg-start: #eaf8ff;
   --bg-end: #f7fff8;
@@ -406,8 +407,71 @@ button[type="submit"]:hover {
   color: #ebffa5;
 }
 
-@media (max-width: 900px) {
-  .container {
-    grid-template-columns: 1fr;
+@media (max-width: 920px) {
+  body{
+max-width: 500px;
+height: 900px;
   }
+  .result{
+    position: relative;
+    width: 100%;
+    margin-left: 20px;
+    
+
+  }
+  .container{
+    width: 400px;
+    margin-top: 5px;
+    padding: 10px;
+    align-items: center;
+    margin-left: 70px;
+  }
+.form-heading {
+  display: flex;
+  font-weight: 900;
+  margin-right: 120px;
+
 }
+.input-container input{
+  width: 300px;
+  padding: 0.8rem;
+  font-family:Arial, Helvetica, sans-serif;
+  font-weight: 900;
+  border: 0.5px solid var(--state-700);
+  border-radius: 5px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+input-container {
+  margin: 1px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 0.5px;
+  margin-left: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  }
